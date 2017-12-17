@@ -28,4 +28,4 @@ Setup:
 
 Thanks to [all the NHZ telegram group](https://t.me/NintendoHacking) for helping me with writing the wiki better than i would ever could do.
 Also this phrase is written by them, so thank you all ❤️
-
+Thanks to @BernardoGiordano for helping and supporting me
